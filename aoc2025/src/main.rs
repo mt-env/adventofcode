@@ -31,7 +31,7 @@ fn main() {
     }
 }
 
-fn run(part_a: fn(&String) -> i64, file_a: &String, part_b: fn(&String) -> i64, file_b: &String) {
+fn run(part_a: fn(&String) -> i32, file_a: &String, part_b: fn(&String) -> i32, file_b: &String) {
     println!("{}", part_a(file_a));
     println!("{}", part_b(file_b));
 }
